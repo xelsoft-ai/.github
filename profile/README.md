@@ -1,3 +1,5 @@
+![XEL SOFT AI](x-twitter-header_1500x500.png)
+
 # XEL SOFT AI
 
 **Artificial Intelligence for African languages.**
